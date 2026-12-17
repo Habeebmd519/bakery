@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "623234026784",
+    "firebase_url": "https://flutter-login-fe79a-default-rtdb.firebaseio.com",
+    "project_id": "flutter-login-fe79a",
+    "storage_bucket": "flutter-login-fe79a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623234026784:android:4114d29a4a8a19ae0e1b45",
+        "android_client_info": {
+          "package_name": "com.example.bakery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwUmZ_AwVM2q4cbsz-vf0pQqFTTDBMqBI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
